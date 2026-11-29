@@ -1,0 +1,1 @@
+{"allowed_tools":["read_file","search_docs"],"max_calls_per_session":100,"redact_responses":true}
